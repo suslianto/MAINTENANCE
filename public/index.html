@@ -1,65 +1,46 @@
-
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loading...</title> 
-    <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
-    <meta property="og:image" content="https://obormas.web.id/assets/logo-ome.webp">
-    <meta name="description" content="Situs kami sedang dalam perbaikan dan akan segera kembali online.">
-    <meta name="robots" content="noindex, nofollow">
-    <meta http-equiv="Retry-After" content="3600">
-    <meta property="og:title" content="Under Maintenance">
-    <meta property="og:description" content="Situs kami sedang dalam perbaikan dan akan segera kembali online.">
-    <meta property="og:image" content="mt.gif">
-    <meta property="og:type" content="website">
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-            background-color: #ffffff;
-            color: #333;
-            text-align: center;
-            padding: 20px;
-            box-sizing: border-box;
-        }
-        .maintenance-image {
-            width: 50%; 
-            max-width: 1200px; 
-            height: auto;
-            margin-bottom: 0px;
-        }
-        .copyright {
-            font-size: 1.1em;
-            color: #666;
-        }
-        @media (max-width: 768px) {
-            .maintenance-image {
-            width: 120%;
-            }
-            .copyright {
-            font-size: 15px;
-            color: #666;
-        }
-        }
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="We are doing some maintenance on our site. Please come back later."/>
+    <title></title>
+    <link rel="shortcut icon" href="assets/favicon.ico" />
+    <link rel="profile" href="https://gmpg.org/xfn/11" />
+    <link rel="stylesheet" type="text/css" href="assets/style.css" />
+    <script src="assets/webfont.js"></script>
+  </head>
+  <body class="signals-plugin">
+    <div class="maintenance-mode">
+      <div class="s-container">
+        <div class="content">
+          <div class="logo-container">
+            <img
+              title="Logo"
+              alt="Maintenance"
+              src="assets/logo.webp"
+              class="logo"
+            />
+          </div>
+          <h1 class="header-text">This deployment is temporarily paused</h1>
+          <p class="secondary-text">
+            We are doing some temporarily paused on our site. It won't take long, we
+            promise. Come back and visit us again in a few days. Thank you for
+            your patience!
+          </p>
+        </div>
+      </div>
+    </div>
 
-    </style>
-</head>
-<body>
-    <img src="assets/mt.gif" alt="Situs sedang dalam perbaikan" class="maintenance-image">
-    <p class="copyright" id="copyright-text"></p>
     <script>
-        const copyrightElement = document.getElementById('copyright-text');
-        const currentYear = new Date().getFullYear();
-        const domainName = window.location.hostname || 'localhost';
-        document.title = `${domainName} - Under Maintenance`;
-	    copyrightElement.innerHTML = `Copyright &copy; 2025 ∙ ${domainName}<br>All rights reserved.`;
+      WebFont.load({
+        bunny: {
+          families: ["Karla", "Karla"],
+        },
+      });
+      const domainName = window.location.hostname || 'localhost';
+      document.title = `${domainName} - Under Maintenance`;
     </script>
-</body>
+  </body>
 </html>
